@@ -4,6 +4,8 @@ Terra Modal now implements the terra-disclosure-manager, so modal manager is no 
 ## Steps for uplifting from terra-modal 2.0
 If you were previously consuming terra-modal directly, you will need to wrap your component or application with terra-modal, rather than pull the modal into implementation.
 ```diff
++import Modal from 'terra-modal';
+
 const MyApplication = () => (
 +  <Modal>
 -  <MyComponent myProps={propData} />
