@@ -47,5 +47,16 @@ Within your component use the terra-app-delegate disclosure pattern to launch yo
 ```
 
 ## Steps for uplifting from terra-modal-manager 2.0
+Only import needs to change, from terra-modal-manager to terra-modal.
+```diff
+-import ModalManager from 'terra-modal-manager';
++import Modal from 'terra-modal';
 
-No other changes are necessary.
+const MyApplication = () => (
+-  <ModalManager>
++  <Modal>
+    <MyComponent myProps={propData} />
+-  </ModalManger>
++  </Modal>
+);
+```
